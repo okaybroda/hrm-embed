@@ -1,0 +1,71 @@
+{
+  "checkpoint": "viventhraa96/HRM-Embed-0.6b",
+  "model": "HRM-0.6B-Embed",
+  "domains": {
+    "aops": {
+      "raw": 0.16273,
+      "rewrite": 0.27514,
+      "merged": 0.26204
+    },
+    "biology": {
+      "raw": 0.20395,
+      "rewrite": 0.4564,
+      "merged": 0.45976
+    },
+    "earth_science": {
+      "raw": 0.20201,
+      "rewrite": 0.30861,
+      "merged": 0.33753
+    },
+    "economics": {
+      "raw": 0.17526,
+      "rewrite": 0.35654,
+      "merged": 0.3435
+    },
+    "leetcode": {
+      "raw": 0.2261,
+      "rewrite": 0.12897,
+      "merged": 0.26458
+    },
+    "pony": {
+      "raw": 0.01149,
+      "rewrite": 0.4648,
+      "merged": 0.3109
+    },
+    "psychology": {
+      "raw": 0.21267,
+      "rewrite": 0.39348,
+      "merged": 0.36832
+    },
+    "robotics": {
+      "raw": 0.12318,
+      "rewrite": 0.20187,
+      "merged": 0.23957
+    },
+    "stackoverflow": {
+      "raw": 0.12518,
+      "rewrite": 0.27287,
+      "merged": 0.27311
+    },
+    "sustainable_living": {
+      "raw": 0.13558,
+      "rewrite": 0.30918,
+      "merged": 0.26879
+    },
+    "theoremqa_questions": {
+      "raw": 0.29757,
+      "rewrite": 0.44058,
+      "merged": 0.43199
+    },
+    "theoremqa_theorems": {
+      "raw": 0.29398,
+      "rewrite": 0.50361,
+      "merged": 0.48095
+    }
+  },
+  "mean_ndcg10": {
+    "raw": 0.18081,
+    "rewrite": 0.34267,
+    "merged": 0.33675
+  }
+}

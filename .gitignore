@@ -1,0 +1,11 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv*/
+
+# Eval run artifacts (regenerable; the results.json under evals/bright/ ARE tracked)
+bright_lancedb/
+bright_hrm_lancedb_*.json
+*.log
